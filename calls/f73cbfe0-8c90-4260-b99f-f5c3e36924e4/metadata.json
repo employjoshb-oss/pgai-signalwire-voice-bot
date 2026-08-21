@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "f73cbfe0-8c90-4260-b99f-f5c3e36924e4",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "147",
+    "recording_sid":  "eafdd151-821b-445d-94cd-5c06b58d2eba",
+    "recording_status":  "completed",
+    "scenario":  "insurance_question",
+    "scenario_name":  "Insurance coverage question",
+    "status":  "completed",
+    "stream_sid":  "fe7e645f-d8b8-46c5-bd34-8d959c108357",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T03:01:09.257944+00:00"
+}

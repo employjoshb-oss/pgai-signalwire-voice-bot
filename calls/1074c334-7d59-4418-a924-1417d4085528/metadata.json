@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "1074c334-7d59-4418-a924-1417d4085528",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "112",
+    "recording_sid":  "c8a918a0-7cd0-459d-8dc7-5b9f0fb9d216",
+    "recording_status":  "completed",
+    "scenario":  "schedule_headache",
+    "scenario_name":  "Routine appointment scheduling",
+    "status":  "completed",
+    "stream_sid":  "118f0925-8972-4d32-bfca-c2d69725441c",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T02:22:22.655839+00:00"
+}

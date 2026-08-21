@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "9f3cbc67-638d-4858-9792-879cc31d8c61",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "167",
+    "recording_sid":  "6d7ef161-a9ad-4f63-b3d6-db1c052af0a0",
+    "recording_status":  "completed",
+    "scenario":  "office_hours",
+    "scenario_name":  "Office-hours question",
+    "status":  "completed",
+    "stream_sid":  "87b2a420-7bf5-4b08-8142-db4e1674b602",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T02:54:56.611776+00:00"
+}

@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "3df840ec-13c3-4292-a19a-4ee956947717",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "125",
+    "recording_sid":  "4f5145b0-715c-433b-911e-02b4da4e0228",
+    "recording_status":  "completed",
+    "scenario":  "cancel_appointment",
+    "scenario_name":  "Cancel an appointment",
+    "status":  "completed",
+    "stream_sid":  "3599e01f-51c5-47c3-bedc-d600440f4cad",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T02:06:14.003342+00:00"
+}

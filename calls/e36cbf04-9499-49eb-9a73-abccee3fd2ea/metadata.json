@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "e36cbf04-9499-49eb-9a73-abccee3fd2ea",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "140",
+    "recording_sid":  "15661a52-1f2d-4f53-b348-5df3d109618f",
+    "recording_status":  "completed",
+    "scenario":  "medication_refill",
+    "scenario_name":  "Medication refill request",
+    "status":  "completed",
+    "stream_sid":  "759ed9c2-6ab6-45b8-a33f-5aa5945709b7",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T03:28:46.802635+00:00"
+}

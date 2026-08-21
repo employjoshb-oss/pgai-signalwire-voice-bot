@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "bc64b6f1-acaf-4f5a-890f-bbd194e5770d",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "130",
+    "recording_sid":  "1843e5a5-d0e3-4471-b349-c3715dbb1b43",
+    "recording_status":  "completed",
+    "scenario":  "unclear_request",
+    "scenario_name":  "Ambiguous request and repair",
+    "status":  "completed",
+    "stream_sid":  "5651e3ce-5110-43b5-bf89-38a132dca47f",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T01:48:50.394574+00:00"
+}

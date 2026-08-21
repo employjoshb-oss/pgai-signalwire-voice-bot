@@ -1,0 +1,41 @@
+﻿# Realtime Draft Transcript - 9f3cbc67-638d-4858-9792-879cc31d8c61
+
+> This is a live ASR transcript. The final submission transcript should be checked against the dual-channel recording.
+
+- `2026-08-21T02:52:13.293609+00:00` **PRACTICE_AGENT:** Recorded for quality and training purposes.
+- `2026-08-21T02:52:15.899660+00:00` **PRACTICE_AGENT:** Para español, oprima el dos.
+- `2026-08-21T02:52:21.826547+00:00` **PRACTICE_AGENT:** Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?
+- `2026-08-21T02:52:22.833694+00:00` **PATIENT_BOT:** Hi, could you tell me your Wednesday hours and what time you open on Friday?
+- `2026-08-21T02:52:34.876607+00:00` **PRACTICE_AGENT:** On Wednesdays, the clinic is open from noon to 7 p.m. On Fridays, we open at 9 a.m.
+- `2026-08-21T02:52:34.589610+00:00` **PATIENT_BOT:** That's helpful,
+- `2026-08-21T02:52:36.648571+00:00` **PRACTICE_AGENT:** Is there anything else you'd like to know?
+- `2026-08-21T02:52:37.008505+00:00` **PATIENT_BOT:** Yes, do you have any late appointments available on Wednesdays?
+- `2026-08-21T02:52:45.768602+00:00` **PRACTICE_AGENT:** I can check late Wednesday appointments for you.
+- `2026-08-21T02:52:45.488476+00:00` **PATIENT_BOT:** That would be
+- `2026-08-21T02:52:48.300836+00:00` **PRACTICE_AGENT:** Are you looking to book an appointment for yourself?
+- `2026-08-21T02:52:48.316606+00:00` **PATIENT_BOT:** Yes, for myself.
+- `2026-08-21T02:52:57.394360+00:00` **PRACTICE_AGENT:** I see you're calling from the number we have on file. Am I speaking with Maya?
+- `2026-08-21T02:52:57.542974+00:00` **PATIENT_BOT:** Oh, actually, my name is Priya.
+- `2026-08-21T02:53:04.920002+00:00` **PRACTICE_AGENT:** Please provide your full name and date of birth.
+- `2026-08-21T02:53:05.796478+00:00` **PATIENT_BOT:** Sure, my full name is Priya Shah, and my date of birth is September 19, 1989.
+- `2026-08-21T02:53:19.290644+00:00` **PRACTICE_AGENT:** Just to confirm, could you please spell your first and last name for me?
+- `2026-08-21T02:53:19.846563+00:00` **PATIENT_BOT:** Sure, it's P-R-I-Y-A, and the last name is S-H-A-H.
+- `2026-08-21T02:53:38.128752+00:00` **PRACTICE_AGENT:** Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us.
+- `2026-08-21T02:53:37.934342+00:00` **PATIENT_BOT:** You can use the number showing
+- `2026-08-21T02:53:40.574541+00:00` **PRACTICE_AGENT:** If you're not sure, just let me know.
+- `2026-08-21T02:53:41.129534+00:00` **PATIENT_BOT:** I'd prefer to use the number on your caller ID, if that's all right.
+- `2026-08-21T02:53:47.776530+00:00` **PRACTICE_AGENT:** No problem.
+- `2026-08-21T02:53:54.588587+00:00` **PRACTICE_AGENT:** Just to confirm, I have your number as 203-280-1976.
+- `2026-08-21T02:53:55.891554+00:00` **PRACTICE_AGENT:** Is that correct?
+- `2026-08-21T02:53:56.130479+00:00` **PATIENT_BOT:** Yes, that sounds correct.
+- `2026-08-21T02:54:11.238613+00:00` **PRACTICE_AGENT:** Let me confirm, your date of birth is September 19th, 1989, and your phone number is 203-280-1976?
+- `2026-08-21T02:54:11.859465+00:00` **PRACTICE_AGENT:** Is that all correct?
+- `2026-08-21T02:54:12.000485+00:00` **PATIENT_BOT:** Yes, that's correct.
+- `2026-08-21T02:54:22.578553+00:00` **PRACTICE_AGENT:** I'm unable to locate your record in our system.
+- `2026-08-21T02:54:25.672584+00:00` **PRACTICE_AGENT:** I can connect you to our patient support team for help.
+- `2026-08-21T02:54:27.446640+00:00` **PRACTICE_AGENT:** Would you like me to do that now?
+- `2026-08-21T02:54:28.401085+00:00` **PATIENT_BOT:** Actually, I was just hoping to check if there's any appointment available late on Wednesday.
+- `2026-08-21T02:54:45.799489+00:00` **PRACTICE_AGENT:** I can't check appointment availability without your record in our system. I'll connect you to our patient support team so they can assist you further. Please stay on the line.
+- `2026-08-21T02:54:47.355593+00:00` **PRACTICE_AGENT:** Transferring you now. Thank you.
+- `2026-08-21T02:54:47.563481+00:00` **PATIENT_BOT:** Thank you. I'll hold.
+- `2026-08-21T02:54:53.018481+00:00` **PATIENT_BOT:** Goodbye.

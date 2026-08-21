@@ -1,0 +1,12 @@
+.env
+.env.backup
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+calls_archive/
+*.v*-backup
+*.pre-v*-backup
+*.final-audio-baseline
+dev_archive/

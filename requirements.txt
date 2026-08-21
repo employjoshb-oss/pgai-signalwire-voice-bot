@@ -1,0 +1,6 @@
+fastapi>=0.116,<1
+uvicorn[standard]>=0.35,<1
+python-dotenv>=1.0,<2
+python-multipart>=0.0.20,<1
+signalwire-sdk>=3.0.2,<4
+websockets>=15,<17

@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "e239ac2e-e868-401a-bc3d-9ca77615b147",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "146",
+    "recording_sid":  "a29c0276-1878-440d-af48-08af5285c0cb",
+    "recording_status":  "completed",
+    "scenario":  "closed_day_request",
+    "scenario_name":  "Potential closed-day scheduling error",
+    "status":  "completed",
+    "stream_sid":  "372d3423-5337-4ee8-a513-14ceb7773ebb",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T03:22:39.203140+00:00"
+}

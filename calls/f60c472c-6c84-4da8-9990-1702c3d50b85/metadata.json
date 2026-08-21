@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "f60c472c-6c84-4da8-9990-1702c3d50b85",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "122",
+    "recording_sid":  "3155d9bd-123b-4856-a63e-10c0ce28db6b",
+    "recording_status":  "completed",
+    "scenario":  "reschedule_conflict",
+    "scenario_name":  "Reschedule an existing appointment",
+    "status":  "completed",
+    "stream_sid":  "6dd5470c-6874-4c17-9929-4b0b6e94df15",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T02:13:12.835975+00:00"
+}

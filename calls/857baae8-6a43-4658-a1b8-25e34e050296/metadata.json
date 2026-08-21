@@ -1,0 +1,19 @@
+﻿{
+    "call_sid":  "857baae8-6a43-4658-a1b8-25e34e050296",
+    "from":  "+12032801976",
+    "media_format":  {
+                         "channels":  1,
+                         "encoding":  "audio/x-mulaw",
+                         "sampleRate":  8000
+                     },
+    "openai_model":  "gpt-realtime",
+    "recording_duration":  "90",
+    "recording_sid":  "32370580-d0d4-4b3e-8f4a-9f843d465380",
+    "recording_status":  "completed",
+    "scenario":  "location_parking",
+    "scenario_name":  "Location and parking question",
+    "status":  "completed",
+    "stream_sid":  "47231980-20bc-4866-bfd4-ca4b15d2d3f6",
+    "to":  "+18054398008",
+    "updated_at":  "2026-08-21T03:07:49.620104+00:00"
+}
