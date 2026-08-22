@@ -140,3 +140,7 @@ SignalWire's recording callback is saved in `metadata.json`. The final selected 
 - Originating SignalWire number: `+12032801976`
 - Assessment destination: `+18054398008`
 - Final evidence set: 10 manually audited recorded calls
+
+## Loom videos
+- Build and architecture walkthrough: https://www.loom.com/share/de72d0daf12746ceb7e2e8f3b64bf700
+- AI-assisted debugging walkthrough: https://www.loom.com/share/32f0aabe94e84ad78c52f808ea3498f0
